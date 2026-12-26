@@ -19,8 +19,8 @@ Education
 
 **Bachelor of Science in Economics (Minor: Finance)**, Aalto University, Espoo, Finland<br>
 *Sep 2023 – present (expected Q1 2027)*
-* About 80% of the degree completed as of September 2026.
-* Relevant coursework: Econometrics, Microeconomics, Macroeconomics, Data Analysis with Python, Programming, Databases for Data Science.
+* Over 90% of the degree completed as of December 2026.
+* Relevant coursework: Econometrics, Microeconomics, Macroeconomics, Data Analysis with Python, Programming, Market Analysis.
 
 **Finnish Matriculation Examination**, Luostarivuoren Lyseon Lukio, Turku, Finland<br>
 *Aug 2019 – Jun 2022*
@@ -35,7 +35,7 @@ Academic projects
 * Tested parallel trends with event studies and ran robustness checks on policy adoption, migration and the 2008–2009 recession.
 * [Replication package on GitHub](https://github.com/nooavon/Evaluating-Fair-Chance-Employment-Replication-Package)
 
-**[Forecasting Heart Rate in a Run](/portfolio/7-heart-rate-forecasting/)**<br>
+**[Forecasting Heart Rate in a Run](/portfolio/7-heart-rate-forecasting/)** (grade 20/20)<br>
 *Aalto University | Python | Nov 2026*
 * Forecast heart rate 1–120 seconds ahead with naïve, AR/ARX and Kalman-filter state-space models in Python.
 * Evaluated every model fully out of sample with a rolling origin, Diebold–Mariano tests and a moving-block bootstrap. The best model beat the naïve forecast by 4–9% at short horizons.

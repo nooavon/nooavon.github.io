@@ -8,7 +8,7 @@ header:
   og_image: "og/heart-rate.png"
 ---
 
-**Forecasting Methods in Business Analytics course project, Aalto University, 2026**<br>
+**Forecasting Methods in Business Analytics course project, Aalto University, 2026 (grade 20/20)**<br>
 [View the code and report on GitHub](https://github.com/nooavon/Forecasting-heart-rate-in-a-run){: .btn .btn--primary}
 
 ## Question
